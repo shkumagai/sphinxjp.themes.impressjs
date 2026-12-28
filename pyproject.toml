@@ -37,7 +37,7 @@ Homepage = "https://github.com/shkumagai/sphinxjp.themes.impressjs"
 
 [dependency-groups]
 dev = [
-    "nox>=2026.10.20",
+    "nox>=2026.12.24",
 ]
 
 [tool.uv.build-backend]
